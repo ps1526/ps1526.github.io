@@ -31,6 +31,14 @@
   }
 }
 
+/* The sidebar is position:fixed at this width, so it doesn't push the footer down;
+   without a min-height, short pages pull the footer up over the sidebar. */
+@media screen and (min-width: $sidebar-screen-min-width) {
+  #main {
+    min-height: 100vh;
+  }
+}
+
 .page__footer {
   margin-top: 1rem;
 }
