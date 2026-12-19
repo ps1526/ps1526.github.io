@@ -162,6 +162,28 @@
   }
 }
 
+/* Publications list */
+.pub-list {
+  list-style: none;
+  padding-left: 0;
+  margin-top: 0.5rem;
+  font-size: 1.15rem;
+}
+
+.pub-list__item {
+  margin-bottom: 1.25rem;
+  line-height: 1.5;
+}
+
+.pub-list__title {
+  font-weight: 700;
+}
+
+.pub-list__authors,
+.pub-list__venue {
+  opacity: 0.88;
+}
+
 /*
  * Author sidebar: smaller than main column; rem avoids nested-em shrink.
  * Location / school / links share the social-icons list font-size.

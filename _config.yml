@@ -234,8 +234,7 @@ collections:
     output: true
     permalink: /:collection/:path/
   publications:
-    output: true
-    permalink: /:collection/:path/
+    output: false   # listed only on /publications/; titles link to OpenReview (see paperurl in front matter)
   projects:
     output: false   # listed only on /projects/; titles link to GitHub (see repo in front matter)
   talks:

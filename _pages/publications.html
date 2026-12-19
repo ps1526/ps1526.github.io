@@ -1,0 +1,23 @@
+---
+layout: archive
+title: "Publications"
+permalink: /publications/
+author_profile: true
+---
+
+{% include base_path %}
+
+{% comment %}Collection has output:false — docs are only used as data for this list.{% endcomment %}
+{% assign pubs_sorted = site.publications | sort: "relative_path" | reverse %}
+
+<ul class="pub-list">
+  {% for p in pubs_sorted %}
+  <li class="pub-list__item">
+    <a class="pub-list__title" href="{{ p.paperurl }}" rel="noopener noreferrer">{{ p.title }}</a><br>
+    <span class="pub-list__authors">{{ p.authors }}</span><br>
+    <span class="pub-list__venue"><em>{{ p.venue }}</em></span>
+    {% if p.paperurl %}<span> · <a href="{{ p.paperurl }}" rel="noopener noreferrer">OpenReview</a></span>{% endif %}
+    {% if p.arxiv %}<span> · <a href="{{ p.arxiv }}" rel="noopener noreferrer">arXiv</a></span>{% endif %}
+  </li>
+  {% endfor %}
+</ul>
