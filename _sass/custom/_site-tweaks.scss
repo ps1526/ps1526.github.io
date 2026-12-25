@@ -230,3 +230,21 @@
   display: inline-block;
   flex-shrink: 0;
 }
+
+/* Cross-page view transitions: the browser crossfades between pages instead of
+   flashing blank. Unsupported browsers ignore this and load pages normally. */
+@media (prefers-reduced-motion: no-preference) {
+  @view-transition {
+    navigation: auto;
+  }
+}
+
+/* Named elements are matched across pages, so the identical header and sidebar
+   hold still while only the main content crossfades. Each name must be unique per page. */
+.masthead {
+  view-transition-name: site-masthead;
+}
+
+.sidebar {
+  view-transition-name: site-sidebar;
+}
